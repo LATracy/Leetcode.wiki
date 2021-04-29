@@ -1,1 +1,1 @@
-[滑动窗口](https://github.com/LATracy/Leetcode/wiki/%E6%BB%91%E5%8A%A8%E7%AA%97%E5%8F%A3)
+[数组](https://github.com/LATracy/Leetcode/wiki/%E6%95%B0%E7%BB%84)
