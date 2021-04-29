@@ -1,1 +1,1 @@
-1. [数组](https://github.com/LATracy/Leetcode/wiki/%E6%95%B0%E7%BB%84)
+* [数组](https://github.com/LATracy/Leetcode/wiki/%E6%95%B0%E7%BB%84)
